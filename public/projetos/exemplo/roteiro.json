@@ -1,0 +1,173 @@
+{
+  "titulo": "O cemitério de cartuchos da Atari",
+  "formato": "vertical",
+  "voz": "Charon",
+  "estilo": "Narre como um documentário: voz grave, calma e envolvente, com pausas dramáticas.",
+  "musica": "padrao.wav",
+  "volumeMusica": 0.14,
+  "cenas": [
+    {
+      "id": "c01",
+      "fala": "Setembro de 1983. Caminhões da Atari entram num aterro no deserto do Novo México, com uma carga que ninguém deveria ver.",
+      "busca": [
+        "Chihuahuan Desert New Mexico",
+        "Tularosa Basin"
+      ],
+      "destaques": [
+        "ninguém",
+        "ver."
+      ],
+      "elementos": [
+        {
+          "tipo": "data",
+          "texto": "Novo México · 1983",
+          "em": "Setembro"
+        }
+      ],
+      "img": "c01.jpg"
+    },
+    {
+      "id": "c02",
+      "fala": "O destino era Alamogordo, uma cidade pequena, cercada de areia e silêncio.",
+      "busca": [
+        "USA New Mexico location map"
+      ],
+      "destaques": [
+        "silêncio."
+      ],
+      "elementos": [
+        {
+          "tipo": "pino",
+          "x": 51.2,
+          "y": 70.5,
+          "rotulo": "Alamogordo",
+          "em": "Alamogordo"
+        }
+      ],
+      "img": "c02.png"
+    },
+    {
+      "id": "c03",
+      "fala": "Para entender o que havia naqueles caminhões, é preciso voltar um ano no tempo.",
+      "busca": [
+        "Atari 2600 Wood 4Sw",
+        "Atari 2600 console"
+      ],
+      "elementos": [
+        {
+          "tipo": "titulo",
+          "sobre": "Capítulo um",
+          "texto": "O jogo de cinco semanas",
+          "em": "voltar"
+        }
+      ],
+      "img": "c03.jpg"
+    },
+    {
+      "id": "c04",
+      "fala": "Em 1982, a Atari pagou milhões pelos direitos do filme E.T. e deu ao programador apenas cinco semanas para criar o jogo.",
+      "busca": [
+        "E.T. the Extra-Terrestrial Atari 2600 cartridge",
+        "Atari 2600 cartridges"
+      ],
+      "destaques": [
+        "cinco",
+        "semanas"
+      ],
+      "elementos": [
+        {
+          "tipo": "numero",
+          "valor": 5,
+          "rotulo": "semanas para fazer o jogo",
+          "em": "cinco semanas"
+        }
+      ],
+      "img": "c04.jpg"
+    },
+    {
+      "id": "c05",
+      "fala": "O resultado foi um fracasso. Milhões de cartuchos encalhados nas prateleiras.",
+      "busca": [
+        "Atari 2600 cartridges collection",
+        "Atari cartridges"
+      ],
+      "destaques": [
+        "fracasso."
+      ],
+      "elementos": [
+        {
+          "tipo": "carimbo",
+          "texto": "Fracasso",
+          "em": "fracasso"
+        }
+      ],
+      "img": "c05.jpg"
+    },
+    {
+      "id": "c06",
+      "fala": "E não foi só a Atari. Entre 1983 e 1985, o faturamento dos videogames nos Estados Unidos caiu 97%.",
+      "busca": [
+        "Atari CX40 joystick",
+        "Atari joystick"
+      ],
+      "elementos": [
+        {
+          "tipo": "numero",
+          "valor": 97,
+          "sufixo": "%",
+          "rotulo": "de queda no faturamento",
+          "em": "faturamento"
+        }
+      ],
+      "img": "c06.jpg"
+    },
+    {
+      "id": "c07",
+      "fala": "Por trinta anos, o enterro no deserto foi tratado como lenda. Até que, em abril de 2014, as escavadeiras voltaram ao aterro.",
+      "busca": [
+        "Atari video game burial excavation",
+        "Alamogordo landfill excavation 2014"
+      ],
+      "destaques": [
+        "lenda."
+      ],
+      "elementos": [
+        {
+          "tipo": "data",
+          "texto": "Alamogordo · Abril de 2014",
+          "em": "abril"
+        }
+      ],
+      "img": "c07.jpg"
+    },
+    {
+      "id": "c08",
+      "fala": "E lá estavam eles: cartuchos de E.T., soterrados havia mais de três décadas.",
+      "busca": [
+        "Atari E.T. cartridge excavated",
+        "E.T. Atari landfill cartridges"
+      ],
+      "elementos": [
+        {
+          "tipo": "carimbo",
+          "texto": "Confirmado",
+          "em": "lá estavam"
+        }
+      ],
+      "img": "c08.jpg"
+    },
+    {
+      "id": "c09",
+      "fala": "A lenda era verdade. E o jogo que ajudou a enterrar uma indústria virou peça de museu.",
+      "busca": [
+        "Atari 2600 museum exhibit",
+        "Atari 2600 Jr"
+      ],
+      "destaques": [
+        "verdade.",
+        "museu."
+      ],
+      "img": "c09.jpg"
+    }
+  ]
+}

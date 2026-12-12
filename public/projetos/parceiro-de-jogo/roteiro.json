@@ -1,0 +1,782 @@
+{
+  "titulo": "Parceiro de jogo",
+  "modelo": "historia",
+  "formato": "vertical",
+  "voz": "Puck",
+  "estilo": "Você é o narrador de uma historinha curta de rede social, em português do Brasil. Conte como quem conta um causo para um amigo: curioso, caloroso e com bom humor. Crie suspense antes das revelações, mostre surpresa de verdade nas viradas e diga a última frase com graça, quase rindo. Nada de tom de locutor de rádio.",
+  "musica": "piano.wav",
+  "elenco": {
+    "leo": {
+      "pele": "#c68b59",
+      "camisa": "#f2c14e",
+      "calca": "#3d5a99",
+      "cabelo": {
+        "cor": "#2b1a10",
+        "estilo": "cacheado"
+      },
+      "altura": 0.78
+    },
+    "antonio": {
+      "pele": "#f1c9a5",
+      "camisa": "#5f8f6b",
+      "calca": "#7d7f86",
+      "sapato": "#5a3d2b",
+      "cabelo": {
+        "cor": "#e8e8e8",
+        "estilo": "lados"
+      },
+      "oculos": true,
+      "bigode": "#e8e8e8"
+    }
+  },
+  "cenas": [
+    {
+      "id": "c01",
+      "fala": "Nessa cidade, quando você liga um videogame pela primeira vez, a tela mostra o nome do seu parceiro de jogo pra vida toda.",
+      "cenario": "rua",
+      "atores": [
+        {
+          "quem": "leo",
+          "pos": [
+            -5,
+            0,
+            3
+          ],
+          "para": [
+            0,
+            0,
+            3
+          ],
+          "acao": "andar",
+          "ate": 0.9,
+          "rot": 0,
+          "segurando": true,
+          "objeto": "presente",
+          "expressao": "feliz"
+        }
+      ],
+      "cam": {
+        "de": {
+          "pos": [
+            -5,
+            1.5,
+            9
+          ],
+          "alvo": [
+            -4.5,
+            1,
+            3
+          ]
+        },
+        "para": {
+          "pos": [
+            0,
+            1.4,
+            6.5
+          ],
+          "alvo": [
+            0,
+            1,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "c02",
+      "fala": "No aniversário de dez anos, o Léo ganhou o dele. E ligou na hora, tremendo de ansiedade.",
+      "cenario": "sala",
+      "tv": "#2a3550",
+      "atores": [
+        {
+          "quem": "leo",
+          "pos": [
+            0.3,
+            0,
+            1.55
+          ],
+          "rot": 180,
+          "acao": "sentado",
+          "segurando": true,
+          "expressao": "feliz",
+          "acoes": [
+            {
+              "em": "tremendo",
+              "expressao": "surpreso",
+              "jogando": true
+            }
+          ]
+        }
+      ],
+      "cam": {
+        "de": {
+          "pos": [
+            0.5,
+            1.5,
+            -1.2
+          ],
+          "alvo": [
+            0.3,
+            1,
+            1.55
+          ]
+        },
+        "para": {
+          "pos": [
+            0.4,
+            1.35,
+            -0.2
+          ],
+          "alvo": [
+            0.3,
+            1.1,
+            1.55
+          ]
+        }
+      }
+    },
+    {
+      "id": "c03",
+      "fala": "A tela piscou, e mostrou: Antônio.",
+      "cenario": "sala",
+      "tela": {
+        "texto": "SEU PARCEIRO:\nANTÔNIO",
+        "em": "mostrou",
+        "cor": "#ffffff",
+        "fundo": "#1b3a8c"
+      },
+      "cam": {
+        "de": {
+          "pos": [
+            0.5,
+            1.45,
+            1.4
+          ],
+          "alvo": [
+            0.5,
+            1.35,
+            -3.9
+          ]
+        },
+        "para": {
+          "pos": [
+            0.5,
+            1.38,
+            0.5
+          ],
+          "alvo": [
+            0.5,
+            1.35,
+            -3.9
+          ]
+        }
+      }
+    },
+    {
+      "id": "c04",
+      "fala": "O problema? O Léo não conhecia nenhum Antônio.",
+      "cenario": "sala",
+      "tv": "#1b3a8c",
+      "atores": [
+        {
+          "quem": "leo",
+          "pos": [
+            0.3,
+            0,
+            1.55
+          ],
+          "rot": 180,
+          "acao": "sentado",
+          "segurando": true,
+          "expressao": "surpreso",
+          "acoes": [
+            {
+              "em": "nenhum Antônio",
+              "expressao": "neutro",
+              "olhar": 25
+            }
+          ]
+        }
+      ],
+      "cam": {
+        "de": {
+          "pos": [
+            0.35,
+            1.3,
+            -0.5
+          ],
+          "alvo": [
+            0.3,
+            1.18,
+            1.55
+          ]
+        },
+        "para": {
+          "pos": [
+            0.35,
+            1.28,
+            0.1
+          ],
+          "alvo": [
+            0.3,
+            1.2,
+            1.55
+          ]
+        }
+      }
+    },
+    {
+      "id": "c05",
+      "fala": "Ele perguntou na escola, no bairro, até pro carteiro. Nada.",
+      "cenario": "rua",
+      "atores": [
+        {
+          "quem": "leo",
+          "pos": [
+            -3,
+            0,
+            3
+          ],
+          "para": [
+            4,
+            0,
+            3
+          ],
+          "acao": "andar",
+          "ate": 0.92,
+          "rot": 0,
+          "expressao": "neutro",
+          "acoes": [
+            {
+              "em": "escola",
+              "olhar": 45
+            },
+            {
+              "em": "bairro",
+              "olhar": -45
+            },
+            {
+              "em": "carteiro",
+              "olhar": 40,
+              "expressao": "surpreso"
+            },
+            {
+              "em": "Nada",
+              "olhar": 0,
+              "expressao": "triste"
+            }
+          ]
+        }
+      ],
+      "cam": {
+        "de": {
+          "pos": [
+            -2.5,
+            1.5,
+            8.5
+          ],
+          "alvo": [
+            -2.5,
+            1,
+            3
+          ]
+        },
+        "para": {
+          "pos": [
+            3.6,
+            1.5,
+            8
+          ],
+          "alvo": [
+            3.6,
+            1,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "c06",
+      "fala": "Até que, numa manhã, um caminhão de mudança parou na casa ao lado.",
+      "cenario": "rua",
+      "objetos": [
+        {
+          "tipo": "caminhao",
+          "pos": [
+            -14,
+            0,
+            7.4
+          ],
+          "para": [
+            12.5,
+            0,
+            7.4
+          ],
+          "ate": 0.8
+        }
+      ],
+      "atores": [
+        {
+          "quem": "leo",
+          "pos": [
+            7,
+            0,
+            2.5
+          ],
+          "rot": 20,
+          "expressao": "neutro",
+          "acoes": [
+            {
+              "em": "caminhão",
+              "expressao": "surpreso",
+              "olhar": -50
+            },
+            {
+              "em": "parou",
+              "olhar": 60
+            }
+          ]
+        }
+      ],
+      "cam": {
+        "de": {
+          "pos": [
+            8.5,
+            3,
+            17
+          ],
+          "alvo": [
+            7.5,
+            1.1,
+            3
+          ]
+        },
+        "para": {
+          "pos": [
+            9.5,
+            2.6,
+            14
+          ],
+          "alvo": [
+            9,
+            1.2,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "c07",
+      "fala": "O vizinho novo era um senhor de setenta anos. E o nome dele... era Antônio.",
+      "cenario": "rua",
+      "objetos": [
+        {
+          "tipo": "caminhao",
+          "pos": [
+            12.5,
+            0,
+            7.4
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "pos": [
+            10.9,
+            0.18,
+            6
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "pos": [
+            10.3,
+            0.18,
+            6.15
+          ],
+          "cor": "#b98c5e"
+        }
+      ],
+      "atores": [
+        {
+          "quem": "antonio",
+          "pos": [
+            10.6,
+            0,
+            5.6
+          ],
+          "para": [
+            9.6,
+            0,
+            3
+          ],
+          "acao": "andar",
+          "ate": 0.45,
+          "rot": -90,
+          "segurando": true,
+          "objeto": "caixa",
+          "acoes": [
+            {
+              "em": "era Antônio",
+              "segurando": false,
+              "acenando": true,
+              "expressao": "feliz"
+            }
+          ]
+        },
+        {
+          "quem": "leo",
+          "pos": [
+            8.2,
+            0,
+            2.7
+          ],
+          "rot": 90,
+          "expressao": "neutro",
+          "acoes": [
+            {
+              "em": "era Antônio",
+              "expressao": "surpreso"
+            }
+          ]
+        }
+      ],
+      "cam": {
+        "de": {
+          "pos": [
+            8.9,
+            1.6,
+            9.5
+          ],
+          "alvo": [
+            8.9,
+            1.1,
+            2.9
+          ]
+        },
+        "para": {
+          "pos": [
+            8.9,
+            1.5,
+            7.4
+          ],
+          "alvo": [
+            8.9,
+            1.15,
+            2.9
+          ]
+        }
+      }
+    },
+    {
+      "id": "c08",
+      "fala": "O Léo ficou arrasado. Um vovô? Como parceiro de videogame?",
+      "cenario": "rua",
+      "objetos": [
+        {
+          "tipo": "caminhao",
+          "pos": [
+            12.5,
+            0,
+            7.4
+          ]
+        }
+      ],
+      "atores": [
+        {
+          "quem": "leo",
+          "pos": [
+            8.2,
+            0,
+            2.7
+          ],
+          "rot": 90,
+          "expressao": "triste",
+          "falando": "Um vovô",
+          "acoes": [
+            {
+              "em": "Um vovô",
+              "expressao": "surpreso"
+            },
+            {
+              "em": "parceiro de videogame",
+              "expressao": "triste"
+            }
+          ]
+        },
+        {
+          "quem": "antonio",
+          "pos": [
+            9.6,
+            0,
+            3
+          ],
+          "rot": -90,
+          "expressao": "feliz"
+        }
+      ],
+      "cam": {
+        "de": {
+          "pos": [
+            10.7,
+            1.3,
+            4.3
+          ],
+          "alvo": [
+            8.2,
+            1.08,
+            2.7
+          ]
+        },
+        "para": {
+          "pos": [
+            10.4,
+            1.27,
+            4.1
+          ],
+          "alvo": [
+            8.2,
+            1.1,
+            2.7
+          ]
+        }
+      }
+    },
+    {
+      "id": "c09",
+      "fala": "Mas o senhor sorriu e disse: eu te esperei a vida inteira.",
+      "cenario": "rua",
+      "objetos": [
+        {
+          "tipo": "caminhao",
+          "pos": [
+            12.5,
+            0,
+            7.4
+          ]
+        }
+      ],
+      "atores": [
+        {
+          "quem": "antonio",
+          "pos": [
+            9.6,
+            0,
+            3
+          ],
+          "rot": -90,
+          "expressao": "feliz",
+          "falando": "eu te esperei",
+          "olharBaixo": 14
+        },
+        {
+          "quem": "leo",
+          "pos": [
+            8.2,
+            0,
+            2.7
+          ],
+          "rot": 90,
+          "expressao": "neutro"
+        }
+      ],
+      "cam": {
+        "de": {
+          "pos": [
+            7,
+            1.45,
+            3.55
+          ],
+          "alvo": [
+            9.6,
+            1.45,
+            3
+          ]
+        },
+        "para": {
+          "pos": [
+            7.3,
+            1.47,
+            3.45
+          ],
+          "alvo": [
+            9.6,
+            1.5,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "c10",
+      "fala": "No videogame dele, guardado desde mil novecentos e setenta e oito, a tela dizia: Léo.",
+      "cenario": "quarto",
+      "tela": {
+        "texto": "SEU PARCEIRO:\nLÉO",
+        "em": "a tela",
+        "cor": "#7CFF6B",
+        "fundo": "#0b2a14"
+      },
+      "cam": {
+        "de": {
+          "pos": [
+            0.5,
+            1.45,
+            1.4
+          ],
+          "alvo": [
+            0.5,
+            1.35,
+            -3.9
+          ]
+        },
+        "para": {
+          "pos": [
+            0.5,
+            1.38,
+            0.5
+          ],
+          "alvo": [
+            0.5,
+            1.35,
+            -3.9
+          ]
+        }
+      }
+    },
+    {
+      "id": "c11",
+      "fala": "E aí veio a maior surpresa: o vovô jogava muito. Muito mesmo.",
+      "cenario": "sala",
+      "tv": "#ffd27a",
+      "atores": [
+        {
+          "quem": "leo",
+          "pos": [
+            0,
+            0,
+            1.55
+          ],
+          "rot": 180,
+          "acao": "sentado",
+          "segurando": true,
+          "jogando": true,
+          "expressao": "feliz",
+          "acoes": [
+            {
+              "em": "maior surpresa",
+              "expressao": "surpreso",
+              "olhar": -30
+            }
+          ]
+        },
+        {
+          "quem": "antonio",
+          "pos": [
+            1.05,
+            0,
+            1.55
+          ],
+          "rot": 180,
+          "acao": "sentado",
+          "segurando": true,
+          "jogando": true,
+          "expressao": "neutro",
+          "acoes": [
+            {
+              "em": "jogava muito",
+              "expressao": "feliz",
+              "pulando": true
+            }
+          ]
+        }
+      ],
+      "cam": {
+        "de": {
+          "pos": [
+            0.5,
+            1.5,
+            -2.6
+          ],
+          "alvo": [
+            0.5,
+            1,
+            1.55
+          ]
+        },
+        "para": {
+          "pos": [
+            0.5,
+            1.45,
+            -1.5
+          ],
+          "alvo": [
+            0.5,
+            1.05,
+            1.55
+          ]
+        }
+      }
+    },
+    {
+      "id": "c12",
+      "fala": "Até hoje, o Léo não ganhou nenhuma partida.",
+      "cenario": "sala",
+      "tv": "#ff8a5c",
+      "atores": [
+        {
+          "quem": "leo",
+          "pos": [
+            0,
+            0,
+            1.55
+          ],
+          "rot": 180,
+          "acao": "sentado",
+          "segurando": true,
+          "expressao": "triste",
+          "olhar": -35
+        },
+        {
+          "quem": "antonio",
+          "pos": [
+            1.05,
+            0,
+            1.55
+          ],
+          "rot": 180,
+          "acao": "sentado",
+          "segurando": true,
+          "jogando": true,
+          "expressao": "feliz",
+          "pulando": true
+        }
+      ],
+      "cam": {
+        "de": {
+          "pos": [
+            2.2,
+            1.5,
+            -0.6
+          ],
+          "alvo": [
+            0.5,
+            1.05,
+            1.55
+          ]
+        },
+        "para": {
+          "pos": [
+            3.2,
+            1.9,
+            -2.2
+          ],
+          "alvo": [
+            0.5,
+            1.1,
+            1.55
+          ]
+        }
+      }
+    }
+  ]
+}

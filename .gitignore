@@ -1,0 +1,15 @@
+node_modules/
+out/
+.env
+whisper/
+*.log
+# imagens e áudios de cada vídeo são grandes e regeneráveis; o roteiro fica no git
+public/projetos/*/img/
+public/projetos/*/narracao.*
+public/projetos/*/tempos.json
+public/projetos/*/.narracao-bloco*
+public/projetos/*/.narracao-16k.wav
+# sons e trilhas gerados pelo npm run sons (o render gera sozinho se faltarem)
+public/sons/
+public/musica/padrao.wav
+public/musica/piano.wav

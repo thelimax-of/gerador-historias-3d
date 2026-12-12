@@ -1,0 +1,33 @@
+{
+  "name": "gerador-documentarios",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "novo": "node scripts/novo.mjs",
+    "imagens": "node scripts/imagens.mjs",
+    "narrar": "node scripts/narrar.mjs",
+    "sons": "node scripts/sons.mjs",
+    "sincronizar": "node scripts/sincronizar.mjs",
+    "render": "node scripts/render.mjs",
+    "tudo": "node scripts/tudo.mjs",
+    "vozes": "node scripts/vozes.mjs"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/cli": "4.0.546",
+    "@remotion/google-fonts": "4.0.546",
+    "@remotion/install-whisper-cpp": "4.0.546",
+    "@remotion/three": "^4.0.546",
+    "@types/three": "^0.187.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.546",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "typescript": "^5.9.3"
+  }
+}

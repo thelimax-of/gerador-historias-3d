@@ -1,0 +1,627 @@
+{
+  "titulo": "O videogame usado",
+  "modelo": "historia",
+  "formato": "vertical",
+  "voz": "Puck",
+  "estilo": "Você é o narrador de uma historinha curta e emocionante de rede social, em português do Brasil. Fale como quem conta uma história para um amigo, de perto, com voz suave, calorosa e um pouco emocionada. Nada de tom de locutor de rádio ou de comercial. Ritmo natural, sem pressa, com pausas antes das frases importantes e a voz embargando de leve nas partes tristes.",
+  "musica": "piano.wav",
+  "volumeMusica": 0.16,
+  "elenco": {
+    "leo": {
+      "pele": "#c68b59",
+      "camisa": "#f2c14e",
+      "calca": "#3d5a99",
+      "cabelo": {
+        "cor": "#2b1a10",
+        "estilo": "cacheado"
+      },
+      "altura": 0.78
+    },
+    "antonio": {
+      "pele": "#f1c9a5",
+      "camisa": "#5f8f6b",
+      "calca": "#7d7f86",
+      "sapato": "#5a3d2b",
+      "cabelo": {
+        "cor": "#e8e8e8",
+        "estilo": "lados"
+      },
+      "oculos": true,
+      "bigode": "#e8e8e8"
+    }
+  },
+  "cenas": [
+    {
+      "id": "c01",
+      "fala": "Nessa cidade, todo videogame usado guarda uma última mensagem do antigo dono.",
+      "cenario": "rua",
+      "atores": [
+        {
+          "quem": "leo",
+          "pos": [
+            -4,
+            0,
+            3
+          ],
+          "para": [
+            0.5,
+            0,
+            3
+          ],
+          "acao": "andar",
+          "ate": 0.75,
+          "rot": 0,
+          "acoes": [
+            {
+              "em": "última mensagem",
+              "expressao": "feliz"
+            }
+          ]
+        }
+      ],
+      "cam": {
+        "de": {
+          "pos": [
+            -4,
+            1.7,
+            9.5
+          ],
+          "alvo": [
+            -4,
+            1.1,
+            3
+          ]
+        },
+        "para": {
+          "pos": [
+            0.5,
+            1.7,
+            9.5
+          ],
+          "alvo": [
+            0.5,
+            1.1,
+            3
+          ]
+        }
+      }
+    },
+    {
+      "id": "c02",
+      "fala": "Ninguém sabe como. Você liga o console pela primeira vez, e ela aparece. Só uma vez.",
+      "cenario": "sala",
+      "noite": true,
+      "tv": "#7ec8ff",
+      "cam": {
+        "de": {
+          "pos": [
+            0.5,
+            1.7,
+            4.5
+          ],
+          "alvo": [
+            0.5,
+            1.3,
+            -3.9
+          ]
+        },
+        "para": {
+          "pos": [
+            0.5,
+            1.45,
+            0.2
+          ],
+          "alvo": [
+            0.5,
+            1.35,
+            -3.9
+          ]
+        }
+      }
+    },
+    {
+      "id": "c03",
+      "fala": "O Léo juntou dinheiro por meses. Até que achou um console antigo, numa venda de garagem, por quase nada.",
+      "cenario": "rua",
+      "objetos": [
+        {
+          "tipo": "mesa",
+          "pos": [
+            9,
+            0,
+            0
+          ]
+        },
+        {
+          "tipo": "console",
+          "pos": [
+            9.2,
+            0.85,
+            0.05
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "pos": [
+            8.5,
+            0.96,
+            0
+          ],
+          "cor": "#c9a074"
+        },
+        {
+          "tipo": "caixa",
+          "pos": [
+            10.4,
+            0.2,
+            0.6
+          ],
+          "cor": "#b98c5e"
+        }
+      ],
+      "atores": [
+        {
+          "quem": "antonio",
+          "pos": [
+            9.4,
+            0,
+            -0.9
+          ],
+          "rot": 0,
+          "olhar": -15,
+          "acoes": [
+            {
+              "em": "achou um console",
+              "expressao": "feliz"
+            }
+          ]
+        },
+        {
+          "quem": "leo",
+          "pos": [
+            6,
+            0,
+            3
+          ],
+          "para": [
+            9,
+            0,
+            1.05
+          ],
+          "acao": "andar",
+          "ate": 0.55,
+          "rot": 180,
+          "acoes": [
+            {
+              "em": "console antigo",
+              "expressao": "surpreso"
+            },
+            {
+              "em": "quase nada",
+              "expressao": "feliz",
+              "pulando": true
+            }
+          ]
+        }
+      ],
+      "cam": {
+        "de": {
+          "pos": [
+            6.5,
+            1.8,
+            9.5
+          ],
+          "alvo": [
+            8.5,
+            1.1,
+            1
+          ]
+        },
+        "para": {
+          "pos": [
+            8.2,
+            1.6,
+            5.5
+          ],
+          "alvo": [
+            9,
+            1.1,
+            0.4
+          ]
+        }
+      }
+    },
+    {
+      "id": "c04",
+      "fala": "O vendedor era um senhor quieto. Ele só disse: cuida bem dele.",
+      "cenario": "rua",
+      "objetos": [
+        {
+          "tipo": "mesa",
+          "pos": [
+            9,
+            0,
+            0
+          ]
+        },
+        {
+          "tipo": "caixa",
+          "pos": [
+            8.5,
+            0.96,
+            0
+          ],
+          "cor": "#c9a074"
+        }
+      ],
+      "atores": [
+        {
+          "quem": "antonio",
+          "pos": [
+            9.3,
+            0,
+            -0.9
+          ],
+          "rot": -15,
+          "falando": "cuida bem dele",
+          "olharBaixo": 12,
+          "expressao": "neutro",
+          "acoes": [
+            {
+              "em": "cuida bem dele",
+              "expressao": "triste"
+            }
+          ]
+        },
+        {
+          "quem": "leo",
+          "pos": [
+            8.8,
+            0,
+            1.05
+          ],
+          "rot": 180,
+          "segurando": true,
+          "expressao": "feliz",
+          "olharBaixo": -15,
+          "acoes": [
+            {
+              "em": "cuida bem dele",
+              "expressao": "neutro"
+            }
+          ]
+        }
+      ],
+      "cam": {
+        "de": {
+          "pos": [
+            10.2,
+            1.5,
+            3.4
+          ],
+          "alvo": [
+            9.3,
+            1.45,
+            -0.9
+          ]
+        },
+        "para": {
+          "pos": [
+            9.9,
+            1.55,
+            2.6
+          ],
+          "alvo": [
+            9.3,
+            1.5,
+            -0.9
+          ]
+        }
+      }
+    },
+    {
+      "id": "c05",
+      "fala": "Naquela noite, o Léo ligou o videogame, ansioso pela mensagem.",
+      "cenario": "sala",
+      "noite": true,
+      "tv": "#7ec8ff",
+      "atores": [
+        {
+          "quem": "leo",
+          "pos": [
+            0.5,
+            0,
+            1.55
+          ],
+          "rot": 180,
+          "acao": "sentado",
+          "expressao": "feliz",
+          "segurando": true,
+          "acoes": [
+            {
+              "em": "ansioso",
+              "expressao": "surpreso"
+            }
+          ]
+        }
+      ],
+      "cam": {
+        "de": {
+          "pos": [
+            3.6,
+            1.7,
+            -1.2
+          ],
+          "alvo": [
+            0.6,
+            1,
+            1.7
+          ]
+        },
+        "para": {
+          "pos": [
+            3,
+            1.55,
+            -0.4
+          ],
+          "alvo": [
+            0.5,
+            1.05,
+            1.8
+          ]
+        }
+      }
+    },
+    {
+      "id": "c06",
+      "fala": "A tela ficou preta. E apareceram as palavras: ele era do meu neto.",
+      "cartela": {
+        "texto": "Ele era do meu neto.",
+        "fundo": "#3f6fb5"
+      }
+    },
+    {
+      "id": "c07",
+      "fala": "Ele não pode mais jogar. Joga por ele?",
+      "cartela": {
+        "texto": "Ele não pode mais jogar. Joga por ele?",
+        "fundo": "#3f6fb5"
+      }
+    },
+    {
+      "id": "c08",
+      "fala": "O Léo ficou um tempo em silêncio.",
+      "cenario": "sala",
+      "noite": true,
+      "tv": "#7ec8ff",
+      "atores": [
+        {
+          "quem": "leo",
+          "pos": [
+            0.5,
+            0,
+            1.55
+          ],
+          "rot": 180,
+          "acao": "sentado",
+          "expressao": "triste",
+          "segurando": true,
+          "chorando": true
+        }
+      ],
+      "cam": {
+        "de": {
+          "pos": [
+            0.5,
+            1.35,
+            -0.6
+          ],
+          "alvo": [
+            0.5,
+            1.15,
+            1.85
+          ]
+        },
+        "para": {
+          "pos": [
+            0.5,
+            1.32,
+            0.1
+          ],
+          "alvo": [
+            0.5,
+            1.2,
+            1.85
+          ]
+        }
+      }
+    },
+    {
+      "id": "c09",
+      "fala": "No dia seguinte, ele voltou na casa do senhor, com o videogame debaixo do braço.",
+      "cenario": "rua",
+      "atores": [
+        {
+          "quem": "leo",
+          "pos": [
+            5,
+            0,
+            3
+          ],
+          "para": [
+            9,
+            0,
+            1.2
+          ],
+          "acao": "andar",
+          "segurando": true,
+          "ate": 0.8,
+          "rot": 180,
+          "expressao": "neutro"
+        }
+      ],
+      "cam": {
+        "de": {
+          "pos": [
+            4,
+            1.7,
+            9.5
+          ],
+          "alvo": [
+            6,
+            1.1,
+            2
+          ]
+        },
+        "para": {
+          "pos": [
+            7.5,
+            1.7,
+            8.5
+          ],
+          "alvo": [
+            8.6,
+            1.1,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "id": "c10",
+      "fala": "E perguntou: o senhor quer jogar comigo?",
+      "cenario": "rua",
+      "atores": [
+        {
+          "quem": "antonio",
+          "pos": [
+            9.5,
+            0,
+            -0.6
+          ],
+          "rot": -20,
+          "expressao": "surpreso",
+          "olharBaixo": 15,
+          "acoes": [
+            {
+              "em": "jogar comigo",
+              "expressao": "feliz",
+              "chorando": true
+            }
+          ]
+        },
+        {
+          "quem": "leo",
+          "pos": [
+            8.8,
+            0,
+            0.7
+          ],
+          "rot": 160,
+          "falando": "o senhor quer",
+          "segurando": true,
+          "expressao": "feliz"
+        }
+      ],
+      "cam": {
+        "de": {
+          "pos": [
+            6.3,
+            1.5,
+            2.3
+          ],
+          "alvo": [
+            9.3,
+            1.3,
+            -0.3
+          ]
+        },
+        "para": {
+          "pos": [
+            6.8,
+            1.5,
+            1.9
+          ],
+          "alvo": [
+            9.4,
+            1.4,
+            -0.5
+          ]
+        }
+      }
+    },
+    {
+      "id": "c11",
+      "fala": "Desde então, todo sábado, tem dois jogadores naquela sala.",
+      "cenario": "sala",
+      "tv": "#ffd27a",
+      "atores": [
+        {
+          "quem": "leo",
+          "pos": [
+            -0.05,
+            0,
+            1.55
+          ],
+          "rot": 180,
+          "acao": "sentado",
+          "expressao": "feliz",
+          "segurando": true,
+          "jogando": true,
+          "acoes": [
+            {
+              "em": "dois jogadores",
+              "pulando": true
+            }
+          ]
+        },
+        {
+          "quem": "antonio",
+          "pos": [
+            1.05,
+            0,
+            1.55
+          ],
+          "rot": 180,
+          "acao": "sentado",
+          "expressao": "feliz",
+          "segurando": true,
+          "jogando": true
+        }
+      ],
+      "cam": {
+        "de": {
+          "pos": [
+            0.5,
+            1.6,
+            -3.2
+          ],
+          "alvo": [
+            0.5,
+            1,
+            1.55
+          ]
+        },
+        "para": {
+          "pos": [
+            0.5,
+            1.55,
+            -2.4
+          ],
+          "alvo": [
+            0.5,
+            1.05,
+            1.55
+          ]
+        }
+      }
+    },
+    {
+      "id": "c12",
+      "fala": "Porque algumas mensagens não são pra ler. São pra continuar.",
+      "cartela": {
+        "texto": "Algumas mensagens não são pra ler. São pra continuar."
+      }
+    }
+  ]
+}
